@@ -4,6 +4,7 @@ spring:
     port: 587
     username:
     password:
+
     protocol: smtp
     properties:
       mail:
@@ -24,7 +25,7 @@ spring:
 
 envio:
   email:
-    remetente: matheusbassone@gmail.com
+    remetente:
     nomeRemetente: 'matheusbassone'
 
 server:
